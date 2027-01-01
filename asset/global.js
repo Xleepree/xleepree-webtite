@@ -42,7 +42,7 @@
         footerCT.id = "footer";
         footerCT.innerHTML = `
             <p>
-                © 2026 Xleepree. all content on this website, unless otherwise noted,
+                © 2027 Xleepree. all content on this website, unless otherwise noted,
                 is licensed under a CC BY-NC-SA 4.0 license.
                 ::
                 est. Nov 3, 2024<br>
